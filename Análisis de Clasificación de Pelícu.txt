@@ -1,0 +1,21 @@
+Análisis de Clasificación de Películas en SQL Server
+
+Este proyecto implementa una base de datos relacional robusta en SQL Server diseñada para almacenar, gestionar y analizar métricas cinematográficas (calificaciones, presupuestos, ingresos y géneros). 
+
+Incluye programación avanzada en T-SQL como transacciones, manejo de errores, tipos de tabla personalizados y optimización de consultas mediante vistas analíticas listas para conectar a herramientas de BI como Power BI o Tableau.
+
+🚀 Características del Proyecto
+Diseño Relacional Eficiente: Manejo de relaciones muchos a muchos entre películas y géneros.
+Automatización Segura: Procedimiento almacenado con transacciones (`BEGIN TRANSACTION`) y manejo de excepciones (`TRY...CATCH`) para inserciones masivas de datos sin duplicados ni errores de consistencia.
+Vistas Analíticas Dedicadas: Diseñadas específicamente para reportes de negocio (Cálculo de ROI, tendencias temporales y rendimiento por género).
+
+ 📁 Estructura del Repositorio
+01_schema.sql: Estructura de tablas y restricciones de llave foránea.
+02_data_insertion.sql: Set de datos de prueba basado en éxitos de taquilla.
+03_stored_procedures.sql: Lógica de negocio y SPs de automatización.
+04_analytical_views.sql: Vistas optimizadas para dashboards.
+
+🛠️ Cómo Ejecutarlo
+1. Clona este repositorio.
+2. Ejecuta los scripts en el orden numérico indicado en SQL Server Management Studio (SSMS).
+3. Utiliza las vistas del archivo `04_analytical_views.sql` para explorar los datos o conectarlas a tu herramienta de visualización favorita.
